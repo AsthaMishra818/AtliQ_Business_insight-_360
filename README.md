@@ -1,7 +1,9 @@
 AtliQ Hardware - Business Insights 360
 Project Overview
 AtliQ Hardware's comprehensive Power BI dashboard providing 360-degree business intelligence across Finance, Sales, Marketing, Supply Chain, and Executive operations. The solution enables data-driven decision-making through real-time performance monitoring and advanced analytics.
+
 Live Dashboard Link: https://app.powerbi.com/groups/me/reports/388ab5e1-044a-45ff-bd80-3f26f92c727b/909387d6c11eaf0ee0f1?experience=power-bi
+
 📊 Finance View
 Objectives
 
